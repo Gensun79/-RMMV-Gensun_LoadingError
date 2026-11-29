@@ -12,6 +12,8 @@
  * ==============================================================================
  * This plugin only works for image, audio, and movie files. Additionally, error
  * messages are moved to the top-left of the screen and expire after 30 seconds.
+ *
+ * Shared under a MIT license
  */
  
 (function() {
